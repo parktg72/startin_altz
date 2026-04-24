@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+._*
+
+# Analysis outputs (regenerated from scripts)
+analysis/results/
+analysis/python/__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+study,year,design,n,intervention,comparator,instrument,effect_type,estimate,ci_low,ci_high,follow_up_y,note
+Bosch_HOPE3,2019,RCT,2361,rosuvastatin_10mg,placebo,DSST,mean_difference,-0.54,-1.88,0.80,5.7,HOPE-3 primary cognitive endpoint
+Trompet_PROSPER,2010,RCT,5804,pravastatin_40mg,placebo,MMSE_Stroop_LDC,mean_difference,NA,NA,NA,3.2,No single primary estimate extractable
+Hu,2020,RCT,1244,rosuvastatin_10mg,placebo,composite_MMSE_TMT_DigitSpan,mean_difference,NA,NA,NA,7.0,Composite score - no extractable single MD
+Ye_UKB,2025,prospective_cohort,371019,any_statin,non_user,global_cognitive_z,beta,0.00,-0.04,0.04,9.0,UK Biobank global cognitive z-score

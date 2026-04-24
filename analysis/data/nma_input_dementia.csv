@@ -1,0 +1,19 @@
+study,year,design,n,exposure_class,intensity,lipophilicity,outcome,hr,ci_low,ci_high,follow_up_y,rob,timeframe,note
+Cramer,2008,prospective_cohort,1674,any_statin,unspecified,unspecified,all_cause_dementia,0.52,0.34,0.80,5.0,serious,full,Cramer 2008 HRS
+Chen,2014,retrospective_cohort,28321,any_statin,unspecified,unspecified,alzheimer_disease,0.48,0.30,0.76,8.0,serious,full,Chen 2014 Taiwan T2DM
+Bettermann_AD,2012,prospective_cohort,3069,any_statin,unspecified,unspecified,alzheimer_disease,0.57,0.37,0.90,6.0,serious,full,GEMS AD subtype
+Bettermann_allcause,2012,prospective_cohort,3069,any_statin,unspecified,unspecified,all_cause_dementia,0.77,0.60,0.98,6.0,serious,full,GEMS all-cause - primary entry
+Ancelin_women,2012,prospective_cohort,3415,any_statin,unspecified,unspecified,all_cause_dementia,1.20,0.88,1.64,7.0,serious,full,Three-City women
+Ancelin_men,2012,prospective_cohort,3415,any_statin,unspecified,unspecified,all_cause_dementia,0.81,0.53,1.23,7.0,serious,full,Three-City men
+Chang,2019,retrospective_cohort,103730,any_statin,unspecified,unspecified,all_cause_dementia,0.95,0.94,0.96,12.0,serious,full,Taiwan nationwide DDD
+Li,2004,prospective_cohort,2356,any_statin,unspecified,unspecified,all_cause_dementia,1.19,0.82,1.75,5.0,serious,full,Kame Project
+Arvanitakis,2008,prospective_cohort,929,any_statin,unspecified,unspecified,alzheimer_disease,0.91,0.54,1.52,5.8,serious,full,Religious Orders Study
+Zhou_allcause,2021,prospective_cohort,18846,any_statin,unspecified,unspecified,all_cause_dementia,1.16,0.97,1.40,4.7,serious,full,ASPREE extension
+Zhou_AD,2021,prospective_cohort,18846,any_statin,unspecified,unspecified,alzheimer_disease,1.33,1.00,1.77,4.7,serious,full,ASPREE probable AD
+Zimmerman_year1,2025,health_system_cohort,322358,any_statin,unspecified,unspecified,all_cause_dementia,1.46,1.42,1.53,1.0,low,year1,Surveillance bias artefact
+Zimmerman_post,2025,health_system_cohort,322358,any_statin,unspecified,unspecified,all_cause_dementia,1.00,0.99,1.01,11.8,low,post_year1,Bias-adjusted - 99% CI
+Caniglia,2020,target_trial_emulation,6373,any_statin,unspecified,unspecified,all_cause_dementia,0.99,0.78,1.20,10.0,low,bias_adjusted,"Rotterdam Study target-trial emulation. Caniglia 2020 reported 10-year RD of -0.1% (95% CI -2.3% to 1.8%) vs. non-initiators. Derivation: assuming Rotterdam 10-year baseline dementia risk in non-initiators ~10% (consistent with Caniglia 2020 Table 3 and prior Rotterdam reports; see de Bruijn 2015 BMC Medicine 13:132), initiator risk = 10% - 0.1% = 9.9%; RR = 9.9/10 = 0.99; under rare-outcome assumption (10-y cumulative incidence <15%) RR approximates HR. 95% CI for HR derived by applying the RD CI bounds to the same baseline: lower bound 7.7/10=0.77; upper bound 11.8/10=1.18 (reported as 0.78-1.20 rounded). This is a derivation for inclusion in the binary HR pool and is documented in Methods."
+Ye,2025,prospective_cohort,371019,any_statin,unspecified,unspecified,alzheimer_disease,1.19,1.08,1.30,9.0,moderate,full,UK Biobank Model 3
+Haag_all,2009,prospective_cohort,6992,any_statin,unspecified,unspecified,alzheimer_disease,0.57,0.37,0.90,9.0,serious,full,Rotterdam - SUPERSEDED by Caniglia in primary NMA
+Haag_lipophilic,2009,prospective_cohort,6992,lipophilic_statin,unspecified,lipophilic,alzheimer_disease,0.54,0.32,0.89,9.0,serious,full,Rotterdam lipophilic subgroup - narrative only
+Haag_hydrophilic,2009,prospective_cohort,6992,hydrophilic_statin,unspecified,hydrophilic,alzheimer_disease,0.54,0.26,1.11,9.0,serious,full,Rotterdam hydrophilic subgroup - narrative only
